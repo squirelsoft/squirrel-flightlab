@@ -1,0 +1,19 @@
+# ISM fighter-jet avionics bay — Soft expect map (snapshot of ISM docs)
+# SoT: international-squirrel-machines fighter-jet/diagrams/wiring-harness.md
+#      + kicad/README.md (J1–J4 → A1–A4). Freeze pending Victor ISM #88.
+#
+# pin  role
+1  imu_ax
+2  imu_ay
+3  imu_az
+4  imu_gx
+5  imu_gy
+6  imu_gz
+7  radio_throttle
+8  radio_aileron
+9  radio_elevator
+10 radio_rudder
+11 act_aileron
+12 act_elevator
+13 act_rudder
+14 act_throttle
