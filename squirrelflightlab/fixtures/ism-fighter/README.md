@@ -1,6 +1,6 @@
 # ISM-FJ CI fixtures (temporary Soft snapshots)
 
-**Source of truth:** `github.com/squirelworks/international-squirrel-machines`
+**Source of truth:** `international-squirrel-machines`
 `fighter-jet/` (Victor). Soft does not design the airframe.
 
 These files mirror numbers already published in ISM docs / OpenSCAD so Flight

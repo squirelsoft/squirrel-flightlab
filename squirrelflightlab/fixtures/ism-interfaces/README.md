@@ -5,7 +5,7 @@ from ISM `main` for CI. Soft does **not** fork the SoT — refresh by copying
 from the ISM tree when Victor publishes schema changes:
 
 ```sh
-# from a checkout of squirelworks/international-squirrel-machines
+# from an ISM fighter-jet interfaces checkout
 cp fighter-jet/interfaces/*.yaml \
   path/to/squirrelsoft/squirrelflightlab/fixtures/ism-interfaces/
 # then refresh Soft allowlists if top-level or Soft-cared nested keys changed:
