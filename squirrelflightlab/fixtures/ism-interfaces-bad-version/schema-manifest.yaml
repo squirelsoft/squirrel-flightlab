@@ -4,7 +4,7 @@ aircraft_id: "ISM-FJ-1"
 aircraft_name: "Nutcracker"
 revision: "A"
 status: stub
-owner_repo: "squirelworks/international-squirrel-machines"
+owner_repo: "international-squirrel-machines"
 path_root: "fighter-jet/interfaces"
 source_drawings: []
 files: []
